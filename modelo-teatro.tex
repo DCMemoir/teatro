@@ -1,0 +1,62 @@
+\documentclass[12pt,a4paper,oneside]{memoir}
+\input{pkgdef-teatro.tex}
+
+\begin{document}
+%PRODUZ A CAPA
+\titleGM
+%NUMERA PRÉ-TEXTUAS EM ALGAR. ROMANOS
+\pagenumbering{roman} 
+%PRODUZ O SUMÁRIO (ATOS E CENAS)
+\tableofcontents*
+\clearpage
+%DEFINE PERSONAGENS
+\chapter*{PERSONAGENS}
+	\begin{description}
+	\centering{
+		\item[NOME] identificação na peça
+		\item[NOME] identificação na peça
+		\item[NOME] identificação na peça
+		\item[NOME] identificação na peça
+	}%
+	\end{description}
+\ \\
+	\begin{description}
+		\raggedright{
+			\item[ÉPOCA] Atual/ Séc. XIIIV
+			\item[AÇÃO] Recife/ Mercado Público
+		}%
+	\end{description}
+
+%NOTAS E TEXTOS RELATIVOS À PEÇA
+%MUDAR DE ACORDO...
+\chapter*{Notas, Prefácio, Outros}
+
+%LIMPA NUMERAÇÃO ROMANA E INICIA NUMERAÇÃO ARÁBICA
+\clearpage
+\pagenumbering{arabic}
+%INÍCIO DO DOCUMENTO (PARTE TEXTUAL)
+%CAPS. SEMPRE NÃO NUMERADOS
+%ALTERAR TÍTULO NA 2ª LINHA PARA INCLUSÃO NO "ATOS E CENAS" (SUMÁRIO)
+\chapter*{ATO 1}
+\addcontentsline{toc}{chapter}{Ato 1}
+
+\section*{CENA 1}
+\addcontentsline{toc}{section}{CENA 1}
+
+\dscena{Breve descr. do local}
+\contextocena{Contexto da cena. Descrição do lugar, cenário, etc.}
+
+\personagem{Nome do pers.} \fala{A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. }
+
+\chapter*{ATO 2}
+\addcontentsline{toc}{chapter}{Ato 2}
+
+\section*{CENA 2}
+\addcontentsline{toc}{section}{CENA 2}
+
+\dscena{Breve descr. do local}
+\contextocena{Contexto da cena. Descrição do lugar, cenário, etc.}
+
+\personagem{Nome do pers.} \fala{A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. A fala do personagem. }
+
+\end{document}

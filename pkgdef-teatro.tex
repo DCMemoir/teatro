@@ -1,0 +1,92 @@
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{enumitem}
+\usepackage{textcmds}
+
+%DEFINIÇÕES DA CAPA.
+%PREENCHER COM AS INFORMAÇÕES
+%PADRÃO = \titleGM
+%VER "Some Examples of Title Pages" (Peter Wilson)
+%at http://www.ctan.org/tex-archive/info/latex-samples/TitlePages.
+\newlength{\drop}
+\newcommand*{\titleGM}{\begingroup% Gentle Madness title page style
+	\drop = 0.1\textheight
+	\vspace*{\baselineskip}
+	\vfill
+	\hbox{%
+		\hspace*{0.2\textwidth}%
+		\rule{1pt}{\textheight}
+		\hspace*{0.05\textwidth}%
+		\parbox[b]{0.75\textwidth}{
+			\vbox{%
+				% TÍTULO DA PEÇA
+				\vspace{\drop}{\noindent\HUGE\bfseries O TÍTULO}\\
+				%\vspace{\drop}{\noindent\HUGE\bfseries Title of the play \\[0.5\baselineskip] over two lines}\\
+				% SUBTÍTULO DA PEÇA
+				[2\baselineskip]{\huge\itshape O SUBTÍTULO}\\
+				%[2\baselineskip]{\Large\itshape Subtitle of the play \\[0.5\baselineskip] over two lines}\\
+				% AUTOR
+				[4\baselineskip]{\Large O AUTOR }\par\vspace{0.5\textheight}
+				% PARA MAIS DE UM AUTOR, DESCOMENTAR
+				%[4\baselineskip]{\Large First Author \\[0.5\baselineskip] Second Author \\[0.5\baselineskip] Third Author \\}\par\vspace{0.5\textheight}
+				% EDITORA E ANO DE PUBLICAÇÃO
+				{\noindent \textbf{A EDITORA} \\[0.5\baselineskip] \textbf{O ANO}}\\
+				[\baselineskip]
+			}% end of vbox
+		}% end of parbox
+	}% end of hbox
+	\vfill
+	\null
+	\endgroup}
+
+%ESTILOS DE CAPÍTULO DA CLASSE MEMOIR.
+%PADRÃO = VERVILLE
+%\chapterstyle{bianchi}
+%\chapterstyle{demo}
+%\chapterstyle{demo2}
+%\chapterstyle{demo3}
+\chapterstyle{verville}  % See p92 of the Memoir manual.
+
+%EVITA QUE AS PÁGS. PRÉ-TEXTUAIS SEJAM NUMERADAS.
+\pagenumbering{gobble}
+%EVITA QUE APÓS \tableofcontents SEJA GERADO O NOME 
+%DO DOCUMENTO NO CABEÇALHO.
+\pagestyle{myheadings}
+%CENTRALIZA E RENOMEIA O SUMÁRIO
+\renewcommand{\printtoctitle}[1]{\centering\Large\bfseries Atos e Cenas}  % 
+
+%COMANDOS PERSONALIZADOS
+%INDETIFC. CENA 
+\newcommand{\dscena}[1]{%
+	\begin{center}
+		\textbf{\textsc{{#1}}}
+	\end{center}
+}
+
+%CONTEXTO CENA
+\newcommand{\contextocena}[1]{%
+	\begin{center}
+		\textit{(#1)}
+	\end{center}
+}
+
+%PERSONAGEM
+\newcommand{\personagem}[1]{%
+	\ \\
+	\begin{center}
+		\textbf{\textsc{#1}}
+	\end{center}
+}
+
+%FALA
+\newcommand{\fala}[1]{%
+	\begingroup
+	\leftskip=2cm
+	#1\par
+	\endgroup
+}
+
+%COMANDOS ANTERIORES. NÃO ÚTEIS.
+
+%\setlength{\parindent}{0pt}
